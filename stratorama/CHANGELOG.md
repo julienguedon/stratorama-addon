@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.10
+
+- Trace over a plan you already have: a picture of it (JPEG, PNG, WebP or a page of a PDF) lies
+  under a floor while you draw it. Set its scale from a length you know, line it up, then draw the
+  rooms over it: while it shows, walls land on the centimetre and stay square. In Edit floor >
+  Tracing image, or Start from an existing plan on an empty home. The picture stays in the browser
+  it was added in: not in the home, its backups or its file.
+- Importing a home file, or taking the home online, with a file too large now says so (8 MB at
+  most for stratorama.app).
+
 ## 0.1.9
 
 - The devices of a Home Assistant area, placed in one go: a room whose name is the name of a Home

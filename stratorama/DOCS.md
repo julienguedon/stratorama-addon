@@ -106,6 +106,15 @@ the top of Add element, tick the ones you want and place them, each already link
 room, then drag them where they belong. Undo takes them back. Only the people who may edit the whole
 home see it.
 
+## Trace over a plan you already have
+
+A picture of your plan (an architect's PDF, a scan, a photo, a listing's plan) can lie under a floor
+while you draw it: Edit floor (the pencil of its row) > Tracing image > Add, or Start from an
+existing plan on an empty home. Set its scale from a length you know (two taps on a dimension, a
+wall or a door, then what it really measures), line it up, then draw the rooms over it: while it
+shows, walls land on the centimetre and stay square. The picture stays in the browser it was added
+in, never in the home, its backups or its file: on another tablet or phone, add it again.
+
 ## What leaves your home
 
 Nothing, unless the owner takes the home online. The part that runs all the time reaches Home
@@ -246,6 +255,17 @@ y avez associée (Modifier la pièce > Pièce Home Assistant), propose les appar
 ne sont pas encore sur le plan&nbsp;: en tête d’Ajouter un élément, cochez ceux que vous voulez et
 placez-les, déjà liés, en rangée dans la pièce, puis faites-les glisser à leur place. Annuler les
 retire. Seules les personnes qui peuvent modifier toute la maison le voient.
+
+## Tracer sur un plan que vous avez déjà
+
+L’image de votre plan (un PDF d’architecte, un scan, une photo, le plan d’une annonce) peut se
+placer sous un étage pendant que vous le dessinez&nbsp;: Modifier l’étage (le crayon de sa ligne) >
+Fond de plan > Ajouter, ou Partir d’un plan existant sur une maison vide. Réglez son échelle sur une
+longueur que vous connaissez (deux touches sur une cote, un mur ou une porte, puis ce qu’elle mesure
+vraiment), calez-la, puis dessinez les pièces par-dessus&nbsp;: tant qu’elle s’affiche, les murs
+tombent au centimètre et restent d’équerre. L’image reste dans le navigateur où elle a été ajoutée,
+jamais dans la maison, ses sauvegardes ni son fichier&nbsp;: sur une autre tablette ou un autre
+téléphone, ajoutez-la de nouveau.
 
 ## Ce qui sort de chez vous
 
